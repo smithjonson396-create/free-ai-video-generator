@@ -1,0 +1,12 @@
+VOICE: en-US-AriaNeural
+MUSIC:
+
+---
+IMAGE: a young couple standing under an umbrella in the rain, romantic, soft lighting, cinematic
+Rain was falling gently. She looked into his eyes and smiled.
+---
+IMAGE: close up of two hands holding tightly, emotional atmosphere
+He whispered, "I will never leave you, no matter what happens."
+---
+IMAGE: the couple walking away together under the rain, warm lights in background
+And that night, their story began.
